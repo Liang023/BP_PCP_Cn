@@ -1,0 +1,88 @@
+{
+  "time_horizon": 24,
+  "duration": 3,
+  "num_vehicles": 5,
+  "num_chargers": 5,
+  "vehicles": [
+    {
+      "id": 0,
+      "duration": 3,
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "start": 2,
+          "end": 5
+        },
+        {
+          "candidate_id": 1,
+          "start": 11,
+          "end": 14
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "duration": 3,
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "start": 21,
+          "end": 24
+        },
+        {
+          "candidate_id": 1,
+          "start": 9,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "duration": 3,
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "start": 19,
+          "end": 22
+        },
+        {
+          "candidate_id": 1,
+          "start": 6,
+          "end": 9
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "duration": 3,
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "start": 18,
+          "end": 21
+        },
+        {
+          "candidate_id": 1,
+          "start": 21,
+          "end": 24
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "duration": 3,
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "start": 13,
+          "end": 16
+        },
+        {
+          "candidate_id": 1,
+          "start": 20,
+          "end": 23
+        }
+      ]
+    }
+  ]
+}

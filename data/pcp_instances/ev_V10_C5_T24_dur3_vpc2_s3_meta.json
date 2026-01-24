@@ -1,0 +1,42 @@
+{
+  "num_vertices": 10,
+  "num_edges": 22,
+  "num_partitions": 5,
+  "num_chargers": 5,
+  "vertex_start": [
+    18,
+    17,
+    11,
+    19,
+    20,
+    18,
+    19,
+    0,
+    8,
+    17
+  ],
+  "vertex_end": [
+    21,
+    20,
+    14,
+    22,
+    23,
+    21,
+    22,
+    3,
+    11,
+    20
+  ],
+  "vertex_partition": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4
+  ]
+}

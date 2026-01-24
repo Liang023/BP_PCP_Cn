@@ -1,0 +1,268 @@
+{
+  "time_horizon": 24,
+  "duration": 3,
+  "num_vehicles": 10,
+  "num_chargers": 5,
+  "vehicles": [
+    {
+      "id": 0,
+      "duration": 3,
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "start": 2,
+          "end": 5
+        },
+        {
+          "candidate_id": 1,
+          "start": 11,
+          "end": 14
+        },
+        {
+          "candidate_id": 2,
+          "start": 5,
+          "end": 8
+        },
+        {
+          "candidate_id": 3,
+          "start": 21,
+          "end": 24
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "duration": 3,
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "start": 8,
+          "end": 11
+        },
+        {
+          "candidate_id": 1,
+          "start": 19,
+          "end": 22
+        },
+        {
+          "candidate_id": 2,
+          "start": 6,
+          "end": 9
+        },
+        {
+          "candidate_id": 3,
+          "start": 1,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "duration": 3,
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "start": 13,
+          "end": 16
+        },
+        {
+          "candidate_id": 1,
+          "start": 20,
+          "end": 23
+        },
+        {
+          "candidate_id": 2,
+          "start": 12,
+          "end": 15
+        },
+        {
+          "candidate_id": 3,
+          "start": 16,
+          "end": 19
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "duration": 3,
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "start": 17,
+          "end": 20
+        },
+        {
+          "candidate_id": 1,
+          "start": 14,
+          "end": 17
+        },
+        {
+          "candidate_id": 2,
+          "start": 16,
+          "end": 19
+        },
+        {
+          "candidate_id": 3,
+          "start": 8,
+          "end": 11
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "duration": 3,
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "start": 0,
+          "end": 3
+        },
+        {
+          "candidate_id": 1,
+          "start": 11,
+          "end": 14
+        },
+        {
+          "candidate_id": 2,
+          "start": 14,
+          "end": 17
+        },
+        {
+          "candidate_id": 3,
+          "start": 10,
+          "end": 13
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "duration": 3,
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "start": 13,
+          "end": 16
+        },
+        {
+          "candidate_id": 1,
+          "start": 16,
+          "end": 19
+        },
+        {
+          "candidate_id": 2,
+          "start": 5,
+          "end": 8
+        },
+        {
+          "candidate_id": 3,
+          "start": 17,
+          "end": 20
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "duration": 3,
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "start": 7,
+          "end": 10
+        },
+        {
+          "candidate_id": 1,
+          "start": 0,
+          "end": 3
+        },
+        {
+          "candidate_id": 2,
+          "start": 5,
+          "end": 8
+        },
+        {
+          "candidate_id": 3,
+          "start": 10,
+          "end": 13
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "duration": 3,
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "start": 4,
+          "end": 7
+        },
+        {
+          "candidate_id": 1,
+          "start": 16,
+          "end": 19
+        },
+        {
+          "candidate_id": 2,
+          "start": 11,
+          "end": 14
+        },
+        {
+          "candidate_id": 3,
+          "start": 21,
+          "end": 24
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "duration": 3,
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "start": 14,
+          "end": 17
+        },
+        {
+          "candidate_id": 1,
+          "start": 13,
+          "end": 16
+        },
+        {
+          "candidate_id": 2,
+          "start": 16,
+          "end": 19
+        },
+        {
+          "candidate_id": 3,
+          "start": 11,
+          "end": 14
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "duration": 3,
+      "candidates": [
+        {
+          "candidate_id": 0,
+          "start": 11,
+          "end": 14
+        },
+        {
+          "candidate_id": 1,
+          "start": 14,
+          "end": 17
+        },
+        {
+          "candidate_id": 2,
+          "start": 5,
+          "end": 8
+        },
+        {
+          "candidate_id": 3,
+          "start": 12,
+          "end": 15
+        }
+      ]
+    }
+  ]
+}

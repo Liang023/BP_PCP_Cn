@@ -1,0 +1,20 @@
+# results & logs
+result/
+results/
+logs/
+*.log
+*.lp
+*.sol
+
+# solver outputs
+gurobi.log
+opt.log
+solution.txt
+
+# python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
